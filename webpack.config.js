@@ -48,23 +48,3 @@ module.exports = {
     }),
   },
 };
-// const developmentConfig = {
-//     module: {
-//       loaders: [
-//         {
-//           test: /\.font.js$/,
-//           loaders: ['style-loader', 'css-loader', 'fontgen-loader']
-//         },
-//         {
-//           test: /\.css$/,
-//           loaders: ['style-loader', 'css-loader'],
-//           include: stylePaths
-//         },
-//         {
-//           test: /\.scss$/,
-//           loaders: ['style-loader', 'css-loader', 'postcss-loader', 'sass-loader'],
-//           include: stylePaths
-//         }
-//       ]
-//     }
-// };

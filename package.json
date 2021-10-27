@@ -7,8 +7,8 @@
   },
   "license": "MIT",
   "scripts": {
-    "start": "webpack-dev-server --open",
-    "build": "webpack -p --progres --config ./webpack.config.js --mode production"
+    "start": "node init && webpack-dev-server --open",
+    "build": "node init && webpack -p --progres --config ./webpack.config.js --mode production"
   },
   "dependencies": {
     "@babel/core": "^7.14.6",
